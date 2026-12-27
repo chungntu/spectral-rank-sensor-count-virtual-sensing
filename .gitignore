@@ -1,0 +1,9 @@
+# Allow only code and run instructions.
+*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/code/
+!/code/*.py
+!/code/shared/
+!/code/shared/*.py
